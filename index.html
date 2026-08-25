@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProCalc - آلة حاسبة احترافية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <header class="topbar">
+            <div>
+                <h1>ProCalc</h1>
+                <span>Professional Calculator</span>
+            </div>
+
+            <div class="top-actions">
+                <button id="themeBtn">🌙</button>
+                <button id="historyBtn">🕘</button>
+            </div>
+        </header>
+
+        <main>
+
+            <section class="calculator">
+
+                <div class="display">
+
+                    <div class="display-info">
+                        <span id="mode">DEG</span>
+                        <span id="memoryIndicator"></span>
+                    </div>
+
+                    <div id="expression" class="expression"></div>
+
+                    <div id="result" class="result">0</div>
+
+                </div>
+
+                <div class="tools">
+
+                    <button id="degRad">DEG</button>
+                    <button data-action="memory-clear">MC</button>
+                    <button data-action="memory-recall">MR</button>
+                    <button data-action="memory-add">M+</button>
+                    <button data-action="memory-subtract">M−</button>
+
+                </div>
+
+                <div class="scientific">
+
+                    <button data-value="sin(">sin</button>
+                    <button data-value="cos(">cos</button>
+                    <button data-value="tan(">tan</button>
+                    <button data-value="log(">log</button>
+                    <button data-value="ln(">ln</button>
+
+                    <button data-value="π">π</button>
+                    <button data-value="e">e</button>
+                    <button data-value="√(">√</button>
+                    <button data-value="^2">x²</button>
+                    <button data-value="^">xʸ</button>
+
+                    <button data-value="(">(</button>
+                    <button data-value=")">)</button>
+                    <button data-value="%">%</button>
+                    <button data-value="!">x!</button>
+                    <button data-action="backspace">⌫</button>
+
+                </div>
+
+                <div class="keypad">
+
+                    <button class="danger" data-action="clear">AC</button>
+                    <button data-value="(">(</button>
+                    <button data-value=")">)</button>
+                    <button class="operator" data-value="÷">÷</button>
+
+                    <button data-value="7">7</button>
+                    <button data-value="8">8</button>
+                    <button data-value="9">9</button>
+                    <button class="operator" data-value="×">×</button>
+
+                    <button data-value="4">4</button>
+                    <button data-value="5">5</button>
+                    <button data-value="6">6</button>
+                    <button class="operator" data-value="-">−</button>
+
+                    <button data-value="1">1</button>
+                    <button data-value="2">2</button>
+                    <button data-value="3">3</button>
+                    <button class="operator" data-value="+">+</button>
+
+                    <button data-value="00">00</button>
+                    <button data-value="0">0</button>
+                    <button data-value=".">.</button>
+                    <button class="equals" data-action="calculate">=</button>
+
+                </div>
+
+            </section>
+
+            <aside id="historyPanel" class="history-panel">
+
+                <div class="history-header">
+                    <h2>السجل</h2>
+                    <button id="clearHistory">مسح</button>
+                </div>
+
+                <div id="historyList">
+                    <p class="empty-history">لا توجد عمليات بعد</p>
+                </div>
+
+            </aside>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
